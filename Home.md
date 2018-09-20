@@ -6,67 +6,67 @@ Inputs
 
 >**Questions such as:	**
 
-1.Does the machine should be ECOFRIENDLY?	
+1)Does the machine should be ECOFRIENDLY?	
 
-2.What should be the method of cleaning the lake, MANUAL or AUTOMATIC?	
+2)What should be the method of cleaning the lake, MANUAL or AUTOMATIC?	
 
-3.What is the budget for making a machine?	
+3)What is the budget for making a machine?	
 
-4.Does the machine be rugged in nature?	
+4)Does the machine be rugged in nature?	
 
-5.What all Safety measures to be taken while working with machine?	
+5)What all Safety measures to be taken while working with machine?	
 
-6.What is the Minimum hours of working?	
+6)What is the Minimum hours of working?	
 
-7.What SIZE should the machine be?	
+7)What SIZE should the machine be?	
 
-8.What must be Controlling range of the machine?	
+8)What must be Controlling range of the machine?	
 
-9.What much speed should it Travel?	
+9)What much speed should it Travel?	
 
-10.What should be its ENERGY SOURCE?	
+10)What should be its ENERGY SOURCE?	
 
-11.Is it required to have a cutter?
+11)Is it required to have a cutter?
 
-12.Is it required to have a pH testing system?	
+12)Is it required to have a pH testing system?	
 
-13.Does the machine should be Multitasking?	
+13)Does the machine should be Multitasking?	
 
-14.What must be its garbage storage capacity?	
+14)What must be its garbage storage capacity?	
 
-15.Do you want the machine to collect only wastes or also cut the unwanted weeds or both?	
+15)Do you want the machine to collect only wastes or also cut the unwanted weeds or both?	
 
 >**Solutions**
 
-1.The machine should be Eco-friendly, like wise it shouldn't harm the fishes.
+1)The machine should be Eco-friendly, like wise it shouldn't harm the fishes.
 
-2.The machine should be Automatic
+2)The machine should be Automatic
 
-3.The budget is around 4000-5000/-
+3)The budget is around 4000-5000/-
 
-4.Yes, the machine should be Rugged in nature
+4)Yes, the machine should be Rugged in nature
 
-5.The machine should have some covering to the sharp objects, to avoid accidents
+5)The machine should have some covering to the sharp objects, to avoid accidents
 
-6.It should work continuously for minimum 3 hrs
+6)It should work continuously for minimum 3 hrs
 
-7.It should have the dimension of 5x4.feet
+7)It should have the dimension of 5x4.feet
 
-8.The controlling radius of the machine should be 15 feet. 
+8)The controlling radius of the machine should be 15 feet. 
 
-9.It should be able to travel at-least at the speed of  3.m/min.
+9)It should be able to travel at-least at the speed of  3.m/min.
 
-10.The machine should run on battery.
+10)The machine should run on battery.
 
-11.The machine should have a cutter to cut the weeds.
+11)The machine should have a cutter to cut the weeds.
 
-12.The machine should have a pH testing system to check the toxicity of the lake.
+12)The machine should have a pH testing system to check the toxicity of the lake.
 
-13.Yes, the machine should perform various functions
+13)Yes, the machine should perform various functions
 
-14.The storage capacity is about 2L-3L
+14)The storage capacity is about 2L-3L
 
-15.The machine should collect both wastes and also cut the weeds
+15)The machine should collect both wastes and also cut the weeds
 
  
 >**Data on Basic survey and customer interaction:-**     
