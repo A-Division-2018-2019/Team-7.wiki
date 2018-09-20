@@ -128,8 +128,11 @@ References:
 
 	www.solutionsstores.com
 
-	https://en.m.Wikipedia.org[https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=imgres&cd=&cad=rja&uact=8&ved=2ahUKEwiz-Pz0p8rdAhXFp48KHSu9BG8QjRx6BAgBEAU&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DECukMzL55gI&psig=AOvVaw3Tz71jnoFoyH3R0oqECLKx&ust=1537557966987669](image 1)
+	![image 1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTsrQzhERu4bm5P8t7C8MY3be6s5FGxEz1RzZkIANy5DCEBwfT)
+
+![image 2](https://i.ytimg.com/vi/ECukMzL55gI/maxresdefault.jpg)
 
 
+![image 4](https://images-na.ssl-images-amazon.com/images/I/51Uv3bnEpfL._SX425_.jpg)
 
-
+![image 3](https://i.ytimg.com/vi/2vcYSVGvqE4/hqdefault.jpg)
