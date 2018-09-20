@@ -103,6 +103,24 @@ Inputs
 >** Priority among various objectives  by Pair Wise Comparison Chart**
 
 
+Objective    |   Safety	  |  User friendly   | 	 Budget	  |   Rugged    |   Eco-friendly  |   Score
+-----------  |  --------- |   -------------- |    ------- |  ---------  |  -------------- |   ---------
+
+Safety	     |    ***	  |       1	     |      1	  |      1      |         0	  |      3
+---------
+
+User friendly|	   0	  |      ***	     |      1	  |      1      |         1	  |      3
+----------
+
+Budget	     |     0	  |       1	     |     ***	  |      0      |         1	  |      2
+----------
+
+Rugged	     |     0	  |       0	     |      1	  |     ***     |         0	  |      1
+----------
+
+Eco-friendly |	   1	  |       0	     |      0	  |      1      |        ***	  |      2
+
+
 
 >**Rankings of the Objectives :-**
 
