@@ -53,6 +53,7 @@ Function	   |  Mean-1	         |  Mean-2	        |  Mean-3	        |          Me
 2.Weed cutting	   | Cutter	         | Pluck weeds by hands | Weed removal devices	| Spray herbicide       |
 3.Measuring pH	   | Using the pH paper  | pH meter	        | Using litmus paper	| Red cabbage juice     |
 4.Detecting waste  | Sensors	         | Camera	        | Manually	        |                       |
+5.Movement         | hand gesture        | remote control       | mobile app            | 
 
 ![img-20180921-wa0003](https://user-images.githubusercontent.com/42429012/45929955-49342380-bf76-11e8-971d-d86b2dcf7fb4.jpg)
 
