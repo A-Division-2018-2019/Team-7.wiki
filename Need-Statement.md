@@ -1,6 +1,7 @@
 **Problem Definition**
 
->**Need Statement - 4**
+>**Need Statement**
+
 Unkal lake in Hubballi is suffering from various Pollution issues . Hubballi-Dharwad Municipal Corporation is looking for a Robot which automatically sails through and cleans Unkal lake.
 Inputs
 
@@ -123,7 +124,7 @@ Eco-friendly |	   1	  |       0	     |      0	  |      1      |        ***	  |  
 **BASED ON THE INFORMATION GATHERED THROUGH INTERACTION WITH CLIENT, INITIAL SURVEY ; 
   THE PROBLEM STATEMENT IS FORMULATED AS FOLLOWS…**
 
->> **1.3   Framing the Objectives**
+> **1.3   Framing the Objectives**
 
 1. It should be User friendly.
 2. It should cut the water weeds and clean the Lake in wide range
