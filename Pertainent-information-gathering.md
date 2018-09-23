@@ -1,6 +1,6 @@
 # Pertinent Information Gathering
 
-	**Existing Solutions to the Problem**
+## 	**Existing Solutions to the Problem**
 
 	1 Remove weeds manually
                              
@@ -10,7 +10,7 @@
 
 	4 By using JCB's/bulldozers
 
-	**DIY Projects**
+## 	**DIY Projects**
 
 	* Floating river cleaning
 
@@ -20,7 +20,7 @@
 
 	* lake weeds cleaning Project ;Pistia Stratiotes cleaner in Pokhara
 
-	**Components and Sub-Components**
+## 	**Components and Sub-Components**
 
        SL no   | Electronics         | Mechanical
       ------   | -----------         | ----------
@@ -31,7 +31,7 @@
          5     | Remote control      | Ripper
          6     | Sensors
 
-	**Mechanisms/Working Principle of the Components**
+ ## 	**Mechanisms/Working Principle of the Components**
 
 **1.  DC Motor**
 
