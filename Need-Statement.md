@@ -37,7 +37,7 @@ Inputs
 
 15)Do you want the machine to collect only wastes or also cut the unwanted weeds or both?	
 
-###>**Solutions**
+### >Solutions
 
 1)The machine should be Eco-friendly, like wise it shouldn't harm the fishes.
 
