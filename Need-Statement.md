@@ -92,17 +92,15 @@ Inputs
 
 >**1.1 Identifying on client’s objective gives: (Design objectives )**
 
->**1.2 Prioritize the Identified Design Objective**
-
 1. It should cut the Floating weeds and clean the Lake
 2. It should be Automatic and should be able to controlled in wide range
 3. It should be User friendly, Rugged and safe to use
 4. It should have enough  storage capacity to collect floating debris and weeds
 5. It should be  Eco-friendly
 
+>**1.2 Prioritize the Identified Design Objective**
 
 >** Priority among various objectives  by Pair Wise Comparison Chart**
-
 
 Objective    |   Safety	  |  User friendly   | 	 Budget	  |   Rugged    |   Eco-friendly  |   Score
 -----------  |  --------- |   -------------- |    ------- |  ---------  |  -------------- |   ---------
