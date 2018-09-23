@@ -4,19 +4,8 @@ Design a machine to clean the Unkal lake without harming the fishes. It should b
 
 ### Task 2.2: Write Use case diagram to represent the above system.
 
-                                      Connecting machine to remote controller
-                                                                              
-                                      Moment of machine                             
-      ---------------------                                                          --------------------------------
-      | Machine controller |          Detecting and collecting waste material        | Lake maintenance department  |
-      ---------------------                                                          --------------------------------
-                                      Dumping the collected waste material 
-         
-                                      Measuring the pH                                            
-
-                                      Maintenance 
-
-
+![capture](https://user-images.githubusercontent.com/42429012/45930379-104b7d00-bf7d-11e8-8bfe-b3305574c150.PNG)
+                                                                        
 ### **Task 2.3: Functional Structure (Write detailed system sub functions for each Use-case)**
 
 Use-case 1             |      Sub-functions list
@@ -48,14 +37,13 @@ Controlling program    |  Movement
 Battery power	       |  Completion of work
 Sensor	               |  Measures the pH of the water
 
+writing black box
 
+![balck box](https://user-images.githubusercontent.com/42429012/45930381-15103100-bf7d-11e8-8097-f6f8a3b76aaa.PNG)
 
+writing glass box 
 
-
-
-
-
-
+![glass box](https://user-images.githubusercontent.com/42429012/45930382-18a3b800-bf7d-11e8-8237-5b1d8401e0af.PNG)
 
 ### Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the sub functions.
 
@@ -73,3 +61,6 @@ Function	   |  Mean-1	         |  Mean-2	        |  Mean-3	        |          Me
 ![img-20180921-wa0001](https://user-images.githubusercontent.com/42429012/45929960-5a7d3000-bf76-11e8-8dc1-a763bb408474.jpg)
 
 ![img-20180921-wa0000](https://user-images.githubusercontent.com/42429012/45929961-5ea94d80-bf76-11e8-8c3b-fac4272b8f20.jpg)
+
+
+
