@@ -1,11 +1,11 @@
-**Problem Definition**
+# **Problem Definition**
 
->**Need Statement**
+## Need Statement
 
 Unkal lake in Hubballi is suffering from various Pollution issues . Hubballi-Dharwad Municipal Corporation is looking for a Robot which automatically sails through and cleans Unkal lake.
 Inputs
 
->**Questions such as:	**
+### >**Questions such as:**	
 
 1)Does the machine should be ECOFRIENDLY?	
 
@@ -37,7 +37,7 @@ Inputs
 
 15)Do you want the machine to collect only wastes or also cut the unwanted weeds or both?	
 
->**Solutions**
+###>**Solutions**
 
 1)The machine should be Eco-friendly, like wise it shouldn't harm the fishes.
 
@@ -70,9 +70,9 @@ Inputs
 15)The machine should collect both wastes and also cut the weeds
 
  
->**Data on Basic survey and customer interaction:-**     
+## >**Data on Basic survey and customer interaction:-**     
 
-> Observation and from Lit. survey
+### > Observation and from Lit. survey
 
   1.	Based on ease in handling	                           
   2.	Based on Portability	                                 
@@ -80,7 +80,7 @@ Inputs
   4.	Based on the budget	                                  
   5.	A machine that does not harm aquatic animals             
 
-> **Requirements**
+### > **Requirements**
 
   1. The controlling radius of the system should be about 15.feet
   2. The weight of the device should not exceed 5. kg
@@ -88,9 +88,9 @@ Inputs
   4. It should cost around 4000-5000/-
   5. It should Avoid harmful chemicals letting out.
 
->**Objectives**
+### >**Objectives**
 
->**1.1 Identifying on client’s objective gives: (Design objectives )**
+### >**1.1 Identifying on client’s objective gives: (Design objectives )**
 
 1. It should cut the Floating weeds and clean the Lake
 2. It should be Automatic and should be able to controlled in wide range
@@ -98,9 +98,9 @@ Inputs
 4. It should have enough  storage capacity to collect floating debris and weeds
 5. It should be  Eco-friendly
 
->**1.2 Prioritize the Identified Design Objective**
+### >**1.2 Prioritize the Identified Design Objective**
 
->** Priority among various objectives  by Pair Wise Comparison Chart**
+## >** Priority among various objectives  by Pair Wise Comparison Chart**
 
 Objective    |   Safety	  |  User friendly   | 	 Budget	  |   Rugged    |   Eco-friendly  |   Score
 -----------  |  --------- |   -------------- |    ------- |  ---------  |  -------------- |   ---------
@@ -110,7 +110,7 @@ Budget	     |     0	  |       1	     |     ***	  |      0      |         1	  |  
 Rugged	     |     0	  |       0	     |      1	  |     ***     |         0	  |      1
 Eco-friendly |	   1	  |       0	     |      0	  |      1      |        ***	  |      2
 
->**Rankings of the Objectives :-**
+### >**Rankings of the Objectives :-**
 
 1. User-friendly
 2. Safety
@@ -119,10 +119,10 @@ Eco-friendly |	   1	  |       0	     |      0	  |      1      |        ***	  |  
 5. Rugged
 
 
-**BASED ON THE INFORMATION GATHERED THROUGH INTERACTION WITH CLIENT, INITIAL SURVEY ; 
+## **BASED ON THE INFORMATION GATHERED THROUGH INTERACTION WITH CLIENT, INITIAL SURVEY ; 
   THE PROBLEM STATEMENT IS FORMULATED AS FOLLOWS…**
 
-> **1.3   Framing the Objectives**
+### > **1.3   Framing the Objectives**
 
 1. It should be User friendly.
 2. It should cut the water weeds and clean the Lake in wide range
@@ -130,34 +130,34 @@ Eco-friendly |	   1	  |       0	     |      0	  |      1      |        ***	  |  
 4. The machine should be build in budget
 5. It should not harm any aquatic animals, It should Eco-friendly.
 
->**The Problem Definition…**
+## >**The Problem Definition…**
 
 **Version 1.1**
 
 Design a Machine to cut the water weeds and clean the Unkal lake, It should be User-friendly , rugged in nature and safe to use without harming the aquatic animals.
 
-**1.4   Identifying Constraints**
+### **1.4   Identifying Constraints**
 
 1. It should work for at-least three hours continuously.
 2. The controlling system of machine, should not be less than 15.ft.
 3. It should be able to travel at-least at the speed of  3.m/min.
 
->**The Problem Definition…**
+## >**The Problem Definition…**
 
 **Version  1.2**
 
 Design a Machine to cut the water weeds and clean the Unkal lake, It should be User-friendly , rugged in nature and safe to use without harming the aquatic animals; It should work at-least for two hours at once. The controlling radius of the machine should be at-least 15.feet. And it should be able to travel at-least at the speed of 3.m/min.
 	
->**1.5 Establishing the Functions**
+### >**1.5 Establishing the Functions**
 
 1. It should cut the weeds and store it Automatically.
 2. It should be Multitasking machine.
 3. It should have garbage storage capacity to collect the floating debris and weeds
 4. It should also check the pH of water.
 
->**The Problem Definition…**
+## >**The Problem Definition…**
 
-  **Version 1.3**
+**Version 1.3**
 
 Design a Machine to cut the water weeds and clean the Unkal lake , It should be User-friendly , rugged in nature and safe to use without harming the aquatic animals; It should work at-least for two hours at once. The controlling radius of the machine should be at-least 15.feet. And it should be able to travel at-least at the speed of 3.m/min; It should cut the weeds and collect the floating debris/wastes and store them Automatically .
 
