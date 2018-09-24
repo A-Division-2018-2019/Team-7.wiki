@@ -47,11 +47,19 @@ writing glass box
 
 ### **Task 2.5: Conceptual Designs
 
+* Design-1
+
 ![img-20180921-wa0003](https://user-images.githubusercontent.com/42429012/45929955-49342380-bf76-11e8-971d-d86b2dcf7fb4.jpg)
+
+* Design-2
 
 ![img-20180921-wa0002](https://user-images.githubusercontent.com/42429012/45929959-55b87c00-bf76-11e8-9952-36c1b9dd8ea3.jpg)
 
+* Design-3
+
 ![img-20180921-wa0001](https://user-images.githubusercontent.com/42429012/45929960-5a7d3000-bf76-11e8-8dc1-a763bb408474.jpg)
+
+* Design-4
 
 ![img-20180921-wa0000](https://user-images.githubusercontent.com/42429012/45929961-5ea94d80-bf76-11e8-8c3b-fac4272b8f20.jpg)
 
