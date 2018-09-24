@@ -22,19 +22,14 @@
 
 ## 	**Components and Sub-Components**
 
-       SL no   | Electronics         | Mechanical
-      ---------|---------------------| -------------
-         1     | DC Motors           | Metal/fibre sheet
-         
-         2     | Battery             | Nuts ands Bolts
-         
-         3     | Actuators           | Propellers
-        
-         4     | Manipulator Linkage | Mower Pan
-        
-         5     | Remote control      | Ripper
-        
-         6     |  Sensors             
+SL no   | Electronics         | Mechanical
+--------|---------------------| -------------
+1       | DC Motors           | Metal/fibre sheet
+2       | Battery             | Nuts ands Bolts
+3       | Actuators           | Propellers
+4       | Manipulator Linkage | Mower Pan
+5       | Remote control      | Ripper
+6       |  Sensors             
 
  ## 	**Mechanisms/Working Principle of the Components**
 
