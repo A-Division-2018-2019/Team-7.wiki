@@ -37,11 +37,11 @@ Controlling program    |  Movement
 Battery power	       |  Completion of work
 Sensor	               |  Measures the pH of the water
 
-Writing black box
+### Writing black box
 
 ![balck box](https://user-images.githubusercontent.com/42429012/45930381-15103100-bf7d-11e8-8097-f6f8a3b76aaa.PNG)
 
-writing glass box 
+### Writing glass box 
 
 ![glass box](https://user-images.githubusercontent.com/42429012/45930382-18a3b800-bf7d-11e8-8237-5b1d8401e0af.PNG)
 
