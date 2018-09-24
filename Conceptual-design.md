@@ -3,9 +3,9 @@
 Design a machine to clean the Unkal lake without harming the fishes. It should be easy to handle and clean the lake ; It should work at-least for two hours continuously. The controlling radius of the machine should be at-least 15 feet . And it should be able to travel at-least at the speed of 3.m/min; It should cut the weeds and Automatically collect them and also collect the floating debris/wastes and store them. It should also have a mechanism of checking the pH value of the water in the Lake.
 
 ### Task 2.2: Write Use case diagram to represent the above system.
-
-![capture](https://user-images.githubusercontent.com/42429012/45930379-104b7d00-bf7d-11e8-8bfe-b3305574c150.PNG)
                                                                         
+![123](https://user-images.githubusercontent.com/42429012/45938046-e37e8080-bfe3-11e8-99d1-760bc2519c51.PNG)
+
 ### **Task 2.3: Functional Structure (Write detailed system sub functions for each Use-case)**
 
 Use-case 1             |      Sub-functions list
