@@ -23,7 +23,7 @@
 ## 	**Components and Sub-Components**
 
        SL no   | Electronics         | Mechanical
-      ---------|---------------------| --------------
+      ---------|---------------------| -------------
          1     | DC Motors           | Metal/fibre sheet
          
          2     | Battery             | Nuts ands Bolts
@@ -113,7 +113,7 @@
 
 	It can be also used to collect the wastes/debris from the lake and store in the container.	
 
-References:
+### References:
 
 	[www.youtube](https://www.youtube.com/watch?v=7bjthxLEKA8)
 
@@ -133,9 +133,9 @@ References:
 
 	www.solutionsstores.com
 
-	![image 1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTsrQzhERu4bm5P8t7C8MY3be6s5FGxEz1RzZkIANy5DCEBwfT)
+	      ![image 1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTsrQzhERu4bm5P8t7C8MY3be6s5FGxEz1RzZkIANy5DCEBwfT)
 
-![image 2](https://i.ytimg.com/vi/ECukMzL55gI/maxresdefault.jpg)
+ ![image 2](https://i.ytimg.com/vi/ECukMzL55gI/maxresdefault.jpg)
 
 
 ![image 4](https://images-na.ssl-images-amazon.com/images/I/51Uv3bnEpfL._SX425_.jpg)
