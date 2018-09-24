@@ -1,4 +1,4 @@
-Assign weightage for the objectives
+## Assign weightage for the objectives
 
 Objectives   |  Weightage
 -----------  |  --------------
@@ -8,7 +8,7 @@ Budget       | 	  7
 Eco-friendly |	  8
 Rugged       |    6
   
-Pugh Chart
+## Pugh Chart
 
 Objectives  | Design 1 |   Design 2 |	Design 3  |	Design 4
 ---------   | ---------| ---------- | ----------- | --------------
