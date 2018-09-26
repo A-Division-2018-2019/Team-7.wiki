@@ -8,25 +8,13 @@ Design a machine to clean the Unkal lake without harming the fishes. It should b
 
 ### **Task 2.3: Functional Structure (Write detailed system sub functions for each Use-case)**
 
-Use-case 1             |      Sub-functions list
-------------------     |    ----------------------
-Cleaning the lake      |        Detecting the Waste , Cutting Weeds , Measuring the pH , 
-                      
-Use-case 2             |     Sub-functions list
-------------------     |   ----------------------
-Collecting Mechanism   |      Conveyor belt , Collecting bucket  
- 
-Use-case 3             |     Sub-functions list
--------------------    |  -----------------------
-Storing of wastes      |      Inside the machine               |       
- 
-Use-case 4             |     Sub-functions list
--------------------    |  -----------------------
-Cutter                 |      Trimmer , Cutting bucket , Cutting roller , Chemicals
-      
- Use-case 5            |     Sub-functions list
--------------------    |  -----------------------
-Movement               |      Propellers , Tin cans with teeth , Conveyor belt with teeth , Blade roller
+Use-case               |      Sub-functions list
+-----------------------|------------------------------
+1.Cleaning the lake    |Detecting the Waste , Cutting Weeds , Measuring the pH ,                      
+2.Collecting Mechanism |Conveyor belt , Collecting bucket  
+3.Storing of wastes    |Inside the machine                
+4.Cutter               |Trimmer , Cutting bucket , Cutting roller , Chemicals       
+5.Movement             |Propellers , Tin cans with teeth , Conveyor belt with teeth , Blade roller
 
 
 ###  Task 2.4: List the inputs, outputs of the system and represent black box model
