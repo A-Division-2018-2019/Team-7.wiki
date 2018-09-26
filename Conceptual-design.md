@@ -27,7 +27,7 @@ Sensor	               |  Measures the pH of the water
 
 ### Writing black box
 
-![balck box](https://user-images.githubusercontent.com/42429012/45930381-15103100-bf7d-11e8-8097-f6f8a3b76aaa.PNG)
+![bb](https://user-images.githubusercontent.com/42429012/46071802-7bc06500-c19e-11e8-9442-0ee3abab65bd.PNG)
 
 ### Writing glass box 
 
