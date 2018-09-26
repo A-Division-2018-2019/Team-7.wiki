@@ -31,7 +31,7 @@ Sensor	               |  Measures the pH of the water
 
 ### Writing glass box 
 
-![glass box](https://user-images.githubusercontent.com/42429012/45930382-18a3b800-bf7d-11e8-8237-5b1d8401e0af.PNG)
+![098](https://user-images.githubusercontent.com/42429012/46072261-89c2b580-c19f-11e8-850c-903dee567cce.PNG)
 
 ### **Task 2.5: Conceptual Designs
 
