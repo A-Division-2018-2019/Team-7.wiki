@@ -51,7 +51,7 @@ Inputs
 
 6)It should work continuously for minimum 3 hrs
 
-7)It should have the dimension of 5x4.feet
+7)It should have the dimension of 3x2.feet
 
 8)The controlling radius of the machine should be 15 feet. 
 
