@@ -61,3 +61,7 @@ fabrication plan:taking the and cutting it in desigred design drilling the holes
 Fabrication of sub system
 
 Programming Code
+
+![capture](https://user-images.githubusercontent.com/42429012/49452425-30ae7800-f807-11e8-8e66-c51d53240b1b.PNG)
+
+![maincode](https://user-images.githubusercontent.com/42429012/49452781-cf3ad900-f807-11e8-90ca-4ec367164086.PNG)
