@@ -26,6 +26,8 @@
 
 3.3-D model of sub system
 
+![img-20181204-wa0014](https://user-images.githubusercontent.com/42429012/49455952-14faa000-f80e-11e8-8533-4173a7faa1dc.jpg)
+
 4.Electronic Circuit diagram
 
 ![img_20181204_190002_870](https://user-images.githubusercontent.com/42429012/49445161-4025c500-f7f7-11e8-932d-9a3fd9df0b9b.JPG)
