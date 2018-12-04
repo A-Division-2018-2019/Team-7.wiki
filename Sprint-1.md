@@ -60,8 +60,22 @@ fabrication plan:taking the and cutting it in desigred design drilling the holes
 
 Fabrication of sub system
 
+![img_20181204_212053](https://user-images.githubusercontent.com/42429012/49454735-c9df8d80-f80b-11e8-9bb0-e56fca356a9d.jpg)
+
+![screenshot_20181204_210815](https://user-images.githubusercontent.com/42429012/49454744-ccda7e00-f80b-11e8-9ffc-2cfce4a3e5d0.jpg)
+
 Programming Code
 
 ![capture](https://user-images.githubusercontent.com/42429012/49452425-30ae7800-f807-11e8-8e66-c51d53240b1b.PNG)
 
 ![maincode](https://user-images.githubusercontent.com/42429012/49452781-cf3ad900-f807-11e8-90ca-4ec367164086.PNG)
+
+# Testing Phase
+
+Lifting up and down 
+result: the collector is able to lift up and down
+
+Collecting 
+result: it is able to collect the waste
+
+
