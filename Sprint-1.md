@@ -1,6 +1,6 @@
-# Planning phase
+#  Planning phase
 
-##INPUT
+## INPUT
 
 1.Power(Battery)
 
@@ -8,7 +8,7 @@
 
 3.Data(Programming)
 
-## Tasks
+##  Tasks
 
 1.Major sub system is Lifting (metal sheet)
 
@@ -18,7 +18,7 @@
 
 4.Test plan is the lifting of metal sheet up and down and collection of waste
 
-## Output
+##  Output
 
 1.Metal sheet should be lifted both up and down
 
