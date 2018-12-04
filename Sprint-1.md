@@ -78,4 +78,6 @@ result: the collector is able to lift up and down
 Collecting 
 result: it is able to collect the waste
 
+![screenshot_20181204-213823](https://user-images.githubusercontent.com/42429012/49455407-255e4b00-f80d-11e8-9bd3-e681b70fa643.jpg)
+
 
