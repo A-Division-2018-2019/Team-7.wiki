@@ -27,3 +27,37 @@
 3.3-D model of sub system
 
 4.Electronic Circuit diagram
+
+![img_20181204_190002_870](https://user-images.githubusercontent.com/42429012/49445161-4025c500-f7f7-11e8-932d-9a3fd9df0b9b.JPG)
+
+5.Flow Chart
+
+6.Bill f Materials
+
+sl.no |Part name           |Material used |Description            |Quantity Required | Fabrication if needed |
+------|--------------------|--------------|-----------------------|------------------|-----------------------|
+1     |Metal sheet         |Metal         |0.3mm thickness 1*1feet| 1                |Cutting and drilling   |
+2     |Geared DC motor     |     _        |12v,30rpm              | 2                |        _
+3     |Motor Driver        |     _        |5v Dual channel relay  | 1                |        _              |
+4     |hinge               |Metal         |      _                | 2                |        _              |
+5     |Nut and bolt        |     _        |      _                | 8                |Cutting and Fitting    |
+6     |L clamp             |     _        |      _                | 2                | Fixing                |
+7     |thread              |     _        |                       | -                | tying                 |
+
+
+# Sprint 1: Building Phase
+
+## Inputs
+
+Sub system
+
+1.Sheet Metal
+
+2.Electricity
+
+## Task:
+fabrication plan:taking the and cutting it in desigred design drilling the holes and attaching the metal sheet to the body using hinges
+
+Fabrication of sub system
+
+Programming Code
