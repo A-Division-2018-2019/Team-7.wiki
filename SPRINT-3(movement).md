@@ -11,8 +11,6 @@ a.movement
 
 4. EXTENDED ELECTRONIC CIRCUIT DIAGRAM
 
-![circuit](https://user-images.githubusercontent.com/42406881/49490327-76098e80-f875-11e8-9a0b-f57f76ad5d21.PNG)
-
 5.Extended flow chart.
 
 6.BOM
@@ -38,6 +36,8 @@ the boat was tested in the tank built in clite.
 2.Test results
 
 the  boat performed successfully. it floated in water with no issues. It performed the function of cleaning and movement perfectly.
+
+![img-20181205-wa0001](https://user-images.githubusercontent.com/42429012/49491435-211c4700-f87a-11e8-8a22-51cb06790b12.jpg)
 
 
 
