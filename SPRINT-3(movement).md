@@ -15,7 +15,29 @@ circuit](https://user-images.githubusercontent.com/42406881/49490327-76098e80-f8
 
 5.Extended flow chart.
 
+6.BOM
 
+* 12 Volt 300rpm gear motor-2
+
+* relay-2
+
+* Bluetooth module-1
+
+* Propellers-2
+
+#BUILDING 
+
+1.Fabrication Plan.
+2.Holes were drilled at left and right sides of boat and gear motors were fitted there. the dear motor is connected to to relay and in turn to aurdino. these gear motors are controlled by app . these gear motors will control the motion of the boat the motor being of high rpm can take a load of the boat.
+
+# TESTING
+1. test plan
+
+the boat was tested in the tank built in clite.
+
+2.Test results
+
+the  boat performed successfully. it floated in water with no issues. It performed the function of cleaning and movement perfectly.
 
 
 
