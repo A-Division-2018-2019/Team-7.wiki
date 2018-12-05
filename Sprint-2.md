@@ -28,3 +28,8 @@ sl.no |Part name           |Material used |Description            |Quantity Requ
 
 we tested the bot in a pond it floated successfully  now we take up sprint 3 which is the movement of the bot
 
+3d model
+
+![img_20181205_104550](https://user-images.githubusercontent.com/42429012/49491657-144c2300-f87b-11e8-8172-f6424e1a7870.jpg)
+
+
