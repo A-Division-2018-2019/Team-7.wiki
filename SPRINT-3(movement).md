@@ -11,6 +11,8 @@ a.movement
 
 4. EXTENDED ELECTRONIC CIRCUIT DIAGRAM
 
+![screenshot_20181205_095906](https://user-images.githubusercontent.com/42429012/49491543-a30c7000-f87a-11e8-850d-27bd6efc817c.jpg)
+
 5.Extended flow chart.
 
 6.BOM
