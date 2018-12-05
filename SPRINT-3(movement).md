@@ -25,7 +25,7 @@ a.movement
 
 * Propellers-2
 
-#BUILDING 
+# BUILDING 
 
 1.Fabrication Plan.
 2.Holes were drilled at left and right sides of boat and gear motors were fitted there. the dear motor is connected to to relay and in turn to aurdino. these gear motors are controlled by app . these gear motors will control the motion of the boat the motor being of high rpm can take a load of the boat.
